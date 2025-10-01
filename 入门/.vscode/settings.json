@@ -1,0 +1,169 @@
+{
+  "workbench.colorTheme": "Solarized Light", //亮色主题
+  "editor.wordWrap": "on", //自动折叠
+  "explorer.confirmDelete": false,
+  "files.autoSave": "off",
+  "explorer.confirmDragAndDrop": false,
+  // latex-workshop设置
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.showContextMenu": true,
+  "latex-workshop.intellisense.package.enabled": true,
+  "latex-workshop.message.error.show": false,
+  "latex-workshop.message.warning.show": false,
+  // ===== LaTeX 构建相关 =====
+  "latex-workshop.latex.recipes": [
+    // {
+    //   "name": "LaTeXmk",
+    //   "tools": [
+    //     "latexmk"
+    //   ]
+    // },
+    {
+      "name": "tectonic",
+      "tools": [
+        "tectonic"
+      ]
+    },
+    {
+      "name": "XeLaTeX",
+      "tools": [
+        "xelatex"
+      ]
+    },
+    {
+      "name": "PDFLaTeX",
+      "tools": [
+        "pdflatex"
+      ]
+    },
+    {
+      "name": "LuaLaTeX",
+      "tools": [
+        "lualatex"
+      ]
+    },
+    {
+      "name": "BibTeX",
+      "tools": [
+        "bibtex"
+      ]
+    },
+    {
+      "name": "clean assets",
+      "tools": [
+        "clean"
+      ]
+    },
+    {
+      "name": "xelatex -> bibtex -> xelatex*2",
+      "tools": [
+        "xelatex",
+        "bibtex",
+        "xelatex",
+        "xelatex"
+      ]
+    },
+    {
+      "name": "pdflatex -> bibtex -> pdflatex*2",
+      "tools": [
+        "pdflatex",
+        "bibtex",
+        "pdflatex",
+        "pdflatex"
+      ]
+    },
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "bibtex",
+      "command": "bibtex",
+      "args": [
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "clean",
+      "command": "rm",
+      "args": [
+        "%DOCFILE%.synctex.gz",
+        "%DOCFILE%.pdf"
+      ]
+    },
+    // 不支持中文路径
+    // {
+    //   "name": "latexmk",
+    //   "command": "latexmk",
+    //   "args": [
+    //     "-synctex=1",
+    //     "-interaction=nonstopmode",
+    //     "-file-line-error",
+    //     "-pdf",
+    //     "-outdir=%OUTDIR%",
+    //     "%DOCFILE%"
+    //   ]
+    // },
+    {
+      "name": "lualatex",
+      "command": "lualatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "tectonic",
+      "command": "tectonic",
+      "args": [
+        "--synctex",
+        "%DOC_EXT%"
+      ]
+    },
+    {
+      "name": "xelatex",
+      "command": "xelatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOCFILE%"
+      ]
+    },
+  ],
+  // ===== 自动清理缓存文件 =====
+  // 构建完成后自动清理
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  "latex-workshop.latex.clean.method": "glob",
+  // 要清理的临时文件类型
+  "latex-workshop.latex.clean.fileTypes": [
+    "*.aux",
+    "*.bbl",
+    "*.bcf",
+    "*.blg",
+    "*.fdb_latexmk",
+    "*.fls",
+    "*.idx",
+    "*.ilg",
+    "*.ind",
+    "*.lof",
+    "*.lot",
+    "*.log",
+    "*.out",
+    "*.run.xml",
+    "*.toc",
+    "*.nav",
+    "*.snm"
+  ]
+}

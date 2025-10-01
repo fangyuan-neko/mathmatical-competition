@@ -1,0 +1,74 @@
+\documentclass[]{article}
+
+\hyphenation{} % 清空断字规则
+
+\usepackage{ctex}
+\usepackage{mhchem}
+\usepackage{chemfig}
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{algorithmicx}
+\usepackage{hyperref}
+
+\title{数学建模第一次作业}
+\author{方圆}
+\date{2025-10-02}
+\geometry{a4paper,scale=0.8}
+\begin{document}
+\maketitle
+
+\textbf{化学部分原著于2022-05-12}
+
+\subsubsection{醛酮及其衍生物}
+
+课后练习 以下几种物质能否发生反应？条件是什么？
+
+\begin{table}[htbp]
+  \centering
+  \caption{反应条件}
+  \begin{tabular}{@{}cccccccc@{}}
+    \toprule
+    \text{官能团试剂} & \text{双键} & \text{三键} & \text{苯同系物} & \text{醇} & \text{酚} & \text{醛} & \text{酮} \\
+    \midrule
+    \text{酸性高锰酸钾溶液} & & & & & & & \\
+    \text{溴水或溴的四氯化碳} & & & & & & & \\
+    \text{与氢气加成} & & & & & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% 表格示例
+\begin{table}[htbp]
+  \centering
+  \caption{学术活动安排样例} % 表格标题
+  \begin{tabular}{lccc} % 表格列格式，l表示左对齐，c表示居中对齐
+    \toprule % 顶部粗线
+    日期 & 地点 & 活动名称 & 备注 \\ % 表头行
+    \midrule % 中间线
+    2024年8月1日 & 上海 & 学术研讨会 & 主题：人工智能 \\
+    2024年8月15日 & 北京 & 学术交流会 & 主题：数学建模 \\
+    2024年9月1日 & 深圳 & 学术研讨会 & 主题：数据科学 \\
+    2024年10月15日 & 广州 & 创新论坛 & 主题：科技创新 \\
+    \bottomrule % 底部粗线
+  \end{tabular}
+  \label{tab:example} % 表格标签，用于交叉引用
+\end{table}
+
+\subsubsection{分子中醛基、碳碳双键的检验}
+
+对于 \(\ce{\chemfig{*6(-=(-HC=CH-CHO)-=-=)}}\)
+
+用溴水检验先氧化醛基变成羧基，用溴水检验双键，不能用酸性高锰酸钾，因为高锰酸钾既可以氧化双键又可以氧化苯。
+
+\subsubsection{还原反应在有机中的定义} 有机化合物去氧或加氢称还原或氧化反应
+
+\begin{quote}
+加成反应和（氧化）还原反应是有机反应中的两个不同反应类型，不能够放在一起比较。与无机化学中的氧化还原反应定义不同，还原反应在有机化学中的定义是有机化合物的去氧或者加氢，而不是无机化学中的有电子对的转移或者偏向。加成反应的定义是有机分子中的不饱和碳原子跟其他原子或原子团直接结合生成新物质的反应，取其加而成之之意。加成反应中一定会有电子对的转移（不饱和键的断裂和新键的生成），用无机的定义则一定是氧化还原反应，但是不一定是有机中的还原反应。例如乙烯和氢气加成生成乙烷，就既是加成反应也是还原反应，但是类似乙烯和水加成生成乙醇则只是加成反应。\\
+作者：Laniakeaian\\
+链接：\href{https://www.zhihu.com/question/369476206/answer/1001084752}{来源：知乎}\\
+\end{quote}
+
+\end{document}
